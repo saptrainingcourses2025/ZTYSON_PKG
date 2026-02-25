@@ -1,0 +1,4 @@
+@EndUserText.label: 'Tavel Service Definition'
+define service ZSRV_TY_TRAVEL {
+  expose ZC_TY_TRAVEL;
+}

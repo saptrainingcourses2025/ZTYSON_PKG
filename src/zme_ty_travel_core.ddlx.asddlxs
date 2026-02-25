@@ -1,0 +1,10 @@
+@Metadata.layer: #CORE
+annotate entity ZC_TY_TRAVEL
+    with 
+{
+    @UI.lineItem: [{ position:  10, label: 'TravelID CORE '  }]
+    TravelId;
+    @UI.lineItem: [{ position:  20, label: 'AgencyID CORE '  }]
+    AgencyId;
+    
+}  

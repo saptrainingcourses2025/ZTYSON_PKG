@@ -1,0 +1,7 @@
+@Metadata.layer: #CUSTOMER
+annotate entity ZC_TY_TRAVEL
+    with 
+{
+    @UI.lineItem: [{ position:  10, label: 'TravelID CUSTOMER '  }]
+    TravelId;
+}  
